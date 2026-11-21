@@ -10,11 +10,11 @@
 | Location | Mun. Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-11-14 |
+| Last Scraped | 2026-11-21 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-11-14T08:41:43.324Z_
+_Generated: 2026-11-21T14:25:21.142Z_
 
 ### DATA ARCHITECT
 
