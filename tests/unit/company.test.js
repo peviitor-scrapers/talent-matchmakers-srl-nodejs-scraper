@@ -73,9 +73,14 @@ describe('company.js', () => {
   let configSnapshot;
 
   beforeAll(async () => {
-    company = await import('../../scraper/company.js');
     anafCacheSnapshot = snapshotFile(ANAF_CACHE_PATH);
     configSnapshot = snapshotFile(CONFIG_JSON_PATH);
+    // company.js skips ANAF while config.lastScraped is under 7 days old, and a real run
+    // refreshes that date, so make the config stale before it is loaded (restored in afterAll).
+    const cfg = JSON.parse(configSnapshot);
+    cfg.lastScraped = '2000-01-01';
+    fs.writeFileSync(CONFIG_JSON_PATH, JSON.stringify(cfg, null, 2), 'utf-8');
+    company = await import('../../scraper/company.js');
   });
 
   afterAll(() => {
