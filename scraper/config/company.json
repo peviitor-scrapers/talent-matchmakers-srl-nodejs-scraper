@@ -12,6 +12,6 @@
   "career": [
     "https://talentmatchmakers.co/jobs"
   ],
-  "lastScraped": "2026-11-21",
+  "lastScraped": "2026-11-27",
   "scraperFile": "https://github.com/peviitor-scrapers/talent-matchmakers-srl-nodejs-scraper/actions/workflows/job-seeker-ro-spider.yml"
 }
