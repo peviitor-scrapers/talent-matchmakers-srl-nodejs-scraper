@@ -10,8 +10,8 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-11-27 |
+| Last Scraped | 2026-11-28 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-11-27T16:22:21.222Z_
+_Generated: 2026-11-28T15:15:49.149Z_
