@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-06T15:25:19.134Z_
+_Generated: 2026-12-07T18:49:03.749Z_
 
 ### DEVOPS ENGINEER
 
