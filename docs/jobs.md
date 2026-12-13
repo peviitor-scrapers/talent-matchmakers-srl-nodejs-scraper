@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-12T21:48:40.430Z_
+_Generated: 2026-12-13T21:05:29.667Z_
 
 ### OCCUPATIONAL HEALTH & SAFETY RESPONSIBLE
 
