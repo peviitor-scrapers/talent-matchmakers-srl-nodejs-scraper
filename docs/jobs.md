@@ -10,14 +10,20 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (1)
+## Current Job Listings (2)
 
-_Generated: 2026-12-15T01:00:15.850Z_
+_Generated: 2026-12-16T02:02:33.674Z_
 
 ### OCCUPATIONAL HEALTH & SAFETY RESPONSIBLE
 
 - **URL:** [https://talentmatchmakers.co/jobs/8767355-occupational-health-safety-responsible](https://talentmatchmakers.co/jobs/8767355-occupational-health-safety-responsible)
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### HR SPECIALIST (PAYROLL)
+
+- **URL:** [https://talentmatchmakers.co/jobs/8392499-hr-specialist-payroll](https://talentmatchmakers.co/jobs/8392499-hr-specialist-payroll)
 - **Location:** Cluj-Napoca
 - **Status:** scraped
