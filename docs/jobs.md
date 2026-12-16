@@ -12,9 +12,15 @@
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (2)
+## Current Job Listings (3)
 
-_Generated: 2026-12-16T02:02:33.674Z_
+_Generated: 2026-12-16T16:52:30.545Z_
+
+### ACCOUNTANT
+
+- **URL:** [https://talentmatchmakers.co/jobs/8895712-accountant](https://talentmatchmakers.co/jobs/8895712-accountant)
+- **Location:** Cluj-Napoca
+- **Status:** scraped
 
 ### OCCUPATIONAL HEALTH & SAFETY RESPONSIBLE
 
