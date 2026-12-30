@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-12-29 |
+| Last Scraped | 2026-12-30 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-29T14:44:44.110Z_
+_Generated: 2026-12-30T13:52:29.450Z_
 
 ### ACCOUNTANT
 
