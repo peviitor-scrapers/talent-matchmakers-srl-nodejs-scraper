@@ -10,26 +10,8 @@
 | Location | Cluj-Napoca |
 | Website | [https://talentmatchmakers.co](https://talentmatchmakers.co) |
 | Careers | [https://talentmatchmakers.co/jobs](https://talentmatchmakers.co/jobs) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (3)
+## Current Job Listings (0)
 
-_Generated: 2026-12-30T13:52:29.450Z_
-
-### ACCOUNTANT
-
-- **URL:** [https://talentmatchmakers.co/jobs/8895712-accountant](https://talentmatchmakers.co/jobs/8895712-accountant)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### OCCUPATIONAL HEALTH & SAFETY RESPONSIBLE
-
-- **URL:** [https://talentmatchmakers.co/jobs/8767355-occupational-health-safety-responsible](https://talentmatchmakers.co/jobs/8767355-occupational-health-safety-responsible)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### HR SPECIALIST (PAYROLL)
-
-- **URL:** [https://talentmatchmakers.co/jobs/8392499-hr-specialist-payroll](https://talentmatchmakers.co/jobs/8392499-hr-specialist-payroll)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
+_Generated: 2026-12-31T14:05:09.789Z_
